@@ -166,3 +166,10 @@ exec_always --no-startup-id ~/.config/polybar/launch.sh
 
 # set feh wallpaper
 exec_always --no-startup-id feh --bg-fill ~/.config/wallpapers/wallpaper.jpg
+
+#start picom
+exec_always --no-startup-id picom --config ~/.config/picom/picom.conf -b
+
+# start rofi
+bindsym $mod exec rofi -show drun -theme ~/.config/rofi/clippy.rasi
+

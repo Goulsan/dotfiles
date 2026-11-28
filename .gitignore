@@ -10,3 +10,5 @@
 !picom/**
 !wallpapers/
 !wallpapers/**
+!rofi/
+!rofi/**

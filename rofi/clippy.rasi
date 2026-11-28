@@ -1,0 +1,63 @@
+* {
+    bg: #1e1e2e;
+    fg: #747499;
+    accent: #C5C8C6;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    background-color: @bg;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 10px;
+    padding: 12px;
+    width: 40%;
+}
+
+mainbox {
+    spacing: 10px;
+}
+
+inputbar {
+    background-color: #313244;
+    border-radius: 6px;
+    padding: 8px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+    margin: 0 8px 0 0;
+}
+
+listview {
+    lines: 6;
+    scrollbar: false;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: #1e1e2e;
+}
+
+configuration {
+    show-icons: true;
+    icon-theme: "Papirus";
+}
+
+element {
+    padding: 6px 10px;
+    border-radius: 6px;
+    spacing: 10px;
+    children: [ element-icon, element-text ];
+}
+
+element-icon {
+    size: 24px; /* Размер значка */
+    vertical-align: 0.5;
+}
+
+element-text {
+    vertical-align: 0.5;
+}

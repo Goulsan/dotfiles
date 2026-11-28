@@ -14,7 +14,7 @@ doas apk add alpine-base autotiling busybox-mdev-openrc dbus dbus-x11 dmenu doas
 ### 2. Backup your config
 ```shell
 mkdir ~/config-backup
-cp -r .~/.config ~/config-backup
+cp -r ~/.config ~/config-backup
 ```
 ### 3. Remove your current config
 ```shell
@@ -22,7 +22,8 @@ rm -rf ~/.config
 ```
 ### 4. Clone dotfiles
 ```shell
-cd ~/
+mkdir .config
+cd ~/.config
 git clone https://github.com/Goulsan/dotfiles .
 ```
 ### 5. Reboot!

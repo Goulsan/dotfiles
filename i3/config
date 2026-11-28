@@ -190,8 +190,8 @@ gaps outer 5
 # start dunst
 exec_always --no-startup-id dunst
 
-# bind thunar
-bindsym $mod+F1 exec thunar
+# bind dolphin
+bindsym $mod+F1 exec dolphin
 
 # very funny(no) joke
 bindsym Mod1+F4 exec notify-send "Hey!" "That key is used in Windows"
@@ -204,4 +204,5 @@ bindsym $mod+p exec --no-startup-id bash ~/.config/polybar-position.sh
 
 # set kb layouts
 exec_always --no-startup-id "setxkbmap -model pc105 -layout us,ru -option grp:alt_shift_toggle"
+
 

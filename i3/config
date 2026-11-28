@@ -173,3 +173,8 @@ exec_always --no-startup-id picom --config ~/.config/picom/picom.conf -b
 # start rofi
 bindsym $mod exec rofi -show drun -theme ~/.config/rofi/clippy.rasi
 
+# remove window headers
+default_border pixel 2
+default_floating_border pixel 2
+for_window [class="^.*"] border pixel 2
+

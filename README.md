@@ -2,7 +2,7 @@
 Hi! These are my dotfiles for i3. It uses polybar, dunst, picom and etc.
 ![Screenshot](preview2.png)
 ## Last update
-### Initial release!
+* Add picom window animation
 
 ## Installing
 ### 1. Install packages

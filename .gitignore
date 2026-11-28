@@ -12,3 +12,5 @@
 !wallpapers/**
 !rofi/
 !rofi/**
+!dunst/
+!dunst/**

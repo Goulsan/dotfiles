@@ -187,3 +187,11 @@ for_window [class="^.*"] border pixel 0
 gaps inner 10
 gaps outer 5
 
+# start dunst
+exec_always --no-startup-id dunst
+
+# bind thunar
+bindsym $mod+F1 exec thunar
+
+# very funny(no) joke
+bindsym Mod1+F4 exec send-notify "Hey!" "That key is used in Windows. To close window here, press Super+F4"

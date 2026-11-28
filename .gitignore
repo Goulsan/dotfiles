@@ -22,3 +22,6 @@
 !themes/**
 !Thunar/
 !Thunar/**
+!polybar-configs/
+!polybar-configs/**
+!polybar-position.sh

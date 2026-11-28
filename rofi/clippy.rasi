@@ -9,7 +9,7 @@
 window {
     background-color: @bg;
     border: 2px;
-    border-color: @accent;
+    border-color: #1e1e2e;
     border-radius: 10px;
     padding: 12px;
     width: 40%;

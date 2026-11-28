@@ -2,13 +2,13 @@
 Hi! These are my dotfiles for i3. It uses polybar, dunst, picom and etc.
 ![Screenshot](preview2.png)
 ## Last update
-* Add picom window animation
+* Add polybar position change menu (Super+P)
 
 ## Installing
 ### 1. Install packages
 ```shell
 doas apk update
-doas apk add alpine-base autotiling busybox-mdev-openrc dbus dbus-x11 dmenu doas dunst e2fsprogs elogind eudev fastfetch feh firefox fish font-dejavu font-jetbrains-mono-nerd fontconfig git i3status i3wm kitty libpulse lxappearance maim mousepad nano openssl papirus-icon-theme picom polkit-elogind polybar polybar-doc pulseaudio pulseaudio-alsa pulseaudio-dev pulseaudio-utils rofi syslinux thunar udev-init-scripts udev-init-scripts-openrc xf86-input-libinput xinit xorg-server xterm
+doas apk add autotiling bash dbus dbus-x11 dmenu doas dunst e2fsprogs elogind eudev fastfetch feh firefox fish font-dejavu font-jetbrains-mono-nerd fontconfig git i3status i3wm kitty libpulse lxappearance maim mousepad nano openssl papirus-icon-theme picom polkit-elogind polybar polybar-doc pulseaudio pulseaudio-alsa pulseaudio-dev pulseaudio-utils rofi syslinux thunar udev-init-scripts udev-init-scripts-openrc xf86-input-libinput xinit xorg-server xterm
 
 ```
 ### 2. Backup your config
@@ -34,7 +34,8 @@ git clone https://github.com/Goulsan/dotfiles .
 | open terminal | Super + Enter |
 | open thunar | Super + F1 |
 | open firefox | Super + B |
-| open rofi | Super + M |
+| open app menu | Super + M |
+| change polybar position | Super + P |
 | save screenshot to ~/Pictures | PrtScr |
 | close active window | Super + F4 |
 | move active window left | left arrow key|

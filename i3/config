@@ -199,3 +199,5 @@ bindsym Mod1+F4 exec notify-send "Hey!" "That key is used in Windows"
 # save screenshot
 bindsym Print exec --no-startup-id maim "$HOME/Pictures/$(date +%F_%T).png"
 
+# change polybar pos
+bindsym $mod+p exec --no-startup-id bash ~/.config/polybar-position.sh

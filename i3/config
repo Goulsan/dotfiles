@@ -153,10 +153,16 @@ bindsym $mod+r mode "resize"
 #        status_command i3status
 #}
 
-# user-made part
+# clippy's part
 
 # start autotiling
 exec_always --no-startup-id autotiling
 
 # start firefox
 bindsym $mod+b exec firefox
+
+# start polybar
+exec_always --no-startup-id ~/.config/polybar/launch.sh
+
+# set feh wallpaper
+exec_always --no-startup-id feh --bg-fill ~/.config/wallpapers/wallpaper.jpg

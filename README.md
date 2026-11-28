@@ -42,7 +42,7 @@ git clone https://github.com/Goulsan/dotfiles .
 | switch workspace | Super + 0-9 |
 | move window to other workspace | Super + Shift + 0-9 |
 | restart i3 | Super + Shift + R |
-| ¯\_(._.)_/¯ | Alt + F4 |
+| ¯\\\_(.\_.)\_/¯ | Alt + F4 |
 
 ## Thanks to
 [Creator of this theme](https://www.gnome-look.org/p/1014995/)

@@ -171,7 +171,7 @@ exec_always --no-startup-id feh --bg-fill ~/.config/wallpapers/wallpaper.jpg
 exec_always --no-startup-id picom --config ~/.config/picom/picom.conf -b
 
 # start rofi
-bindsym $mod exec rofi -show drun -theme ~/.config/rofi/clippy.rasi
+bindsym $mod+m exec rofi -show drun -theme ~/.config/rofi/clippy.rasi
 
 # remove window headers
 default_border pixel 2
@@ -195,3 +195,7 @@ bindsym $mod+F1 exec thunar
 
 # very funny(no) joke
 bindsym Mod1+F4 exec notify-send "Hey!" "That key is used in Windows"
+
+# save screenshot
+bindsym Print exec --no-startup-id maim "$HOME/Pictures/$(date +%F_%T).png"
+

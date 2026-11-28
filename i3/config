@@ -201,3 +201,7 @@ bindsym Print exec --no-startup-id maim "$HOME/Pictures/$(date +%F_%T).png"
 
 # change polybar pos
 bindsym $mod+p exec --no-startup-id bash ~/.config/polybar-position.sh
+
+# set kb layouts
+exec_always --no-startup-id "setxkbmap -model pc105 -layout us,ru -option grp:alt_shift_toggle"
+

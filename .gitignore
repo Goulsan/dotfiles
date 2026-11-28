@@ -6,3 +6,7 @@
 !kitty/**
 !polybar/
 !polybar/**
+!picom/
+!picom/**
+!wallpapers/
+!wallpapers/**

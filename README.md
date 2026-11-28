@@ -2,13 +2,13 @@
 Hi! These are my dotfiles for i3. It uses polybar, dunst, picom and etc.
 ![Screenshot](preview2.png)
 ## Last update
-* Replace thunar with dolphin
+* Add bluetooth support in polybar
 
 ## Installing
 ### 1. Install packages
 ```shell
 doas apk update
-doas apk add autotiling bash dbus dbus-x11 dmenu doas dunst e2fsprogs elogind eudev fastfetch feh firefox fish font-dejavu font-jetbrains-mono-nerd fontconfig git i3status i3wm kitty libpulse lxappearance maim mousepad nano openssl papirus-icon-theme picom polkit-elogind polybar polybar-doc pulseaudio pulseaudio-alsa pulseaudio-dev pulseaudio-utils rofi setxkbmap dolphin udev-init-scripts udev-init-scripts-openrc xf86-input-libinput xinit xorg-server xterm
+doas apk add autotiling bash bluez blueman dbus dbus-x11 dmenu doas dunst e2fsprogs elogind eudev fastfetch feh firefox fish font-dejavu font-jetbrains-mono-nerd fontconfig git i3status i3wm kitty libpulse lxappearance maim mousepad nano openssl papirus-icon-theme picom polkit-elogind polybar polybar-doc pulseaudio pulseaudio-alsa pulseaudio-dev pulseaudio-utils rofi setxkbmap dolphin udev-init-scripts udev-init-scripts-openrc xf86-input-libinput xinit xorg-server xterm
 
 ```
 ### 2. Backup your config

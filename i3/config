@@ -1,3 +1,4 @@
+include ~/.config/i3/colors.conf
 # auto-generated part
 
 # set super as mod key

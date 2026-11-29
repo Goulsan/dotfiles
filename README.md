@@ -2,13 +2,13 @@
 Hi! These are my dotfiles for i3. It uses polybar, dunst, picom and etc.
 ![Screenshot](preview2.png)
 ## Last update
-* Add bluetooth support in polybar
+* Add matugen support
 
 ## Installing
 ### 1. Install packages
 ```shell
 doas apk update
-doas apk add autotiling bash bluez blueman dbus dbus-x11 dmenu doas dunst e2fsprogs elogind eudev fastfetch feh firefox fish font-dejavu font-jetbrains-mono-nerd fontconfig git i3status i3wm kitty libpulse lxappearance maim mousepad nano openssl papirus-icon-theme picom polkit-elogind polybar polybar-doc pulseaudio pulseaudio-alsa pulseaudio-dev pulseaudio-utils rofi setxkbmap dolphin udev-init-scripts udev-init-scripts-openrc xf86-input-libinput xinit xorg-server xterm
+doas apk add cargo rust musle-dev autotiling bash bluez blueman dbus dbus-x11 dmenu doas dunst e2fsprogs elogind eudev fastfetch feh firefox fish font-dejavu font-jetbrains-mono-nerd fontconfig git i3status i3wm kitty libpulse lxappearance maim mousepad nano openssl papirus-icon-theme picom polkit-elogind polybar polybar-doc pulseaudio pulseaudio-alsa pulseaudio-dev pulseaudio-utils rofi setxkbmap dolphin udev-init-scripts udev-init-scripts-openrc xf86-input-libinput xinit xorg-server xterm
 
 ```
 ### 2. Backup your config
@@ -20,13 +20,17 @@ cp -r ~/.config ~/config-backup
 ```shell
 rm -rf ~/.config
 ```
-### 4. Clone dotfiles
+### 4. Install matugen
+```shell
+cargo install matugen
+```
+### 5. Clone dotfiles
 ```shell
 mkdir .config
 cd ~/.config
 git clone https://github.com/Goulsan/dotfiles .
 ```
-### 5. Reboot!
+### 6. Reboot!
 
 ## Binds
 | Bind | Key |

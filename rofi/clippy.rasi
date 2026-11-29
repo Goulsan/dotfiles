@@ -1,7 +1,8 @@
+@import "~/.config/rofi/colors.rasi"
 * {
-    bg: #1e1e2e;
-    fg: #747499;
-    accent: #C5C8C6;
+   /* bg: #1e1e2e; */
+   /* fg: #747499; */
+   /*  accent: #C5C8C6; */
     background-color: transparent;
     text-color: @fg;
 }
@@ -9,7 +10,7 @@
 window {
     background-color: @bg;
     border: 2px;
-    border-color: #1e1e2e;
+   /* border-color: #1e1e2e; */
     border-radius: 10px;
     padding: 12px;
     width: 40%;
@@ -20,7 +21,7 @@ mainbox {
 }
 
 inputbar {
-    background-color: #313244;
+    /* background-color: #313244; */
     border-radius: 6px;
     padding: 8px;
     children: [ prompt, entry ];
@@ -38,7 +39,7 @@ listview {
 
 element selected {
     background-color: @accent;
-    text-color: #1e1e2e;
+    /*  text-color: #1e1e2e; */
 }
 
 configuration {
@@ -54,7 +55,7 @@ element {
 }
 
 element-icon {
-    size: 24px; /* Размер значка */
+    size: 24px;
     vertical-align: 0.5;
 }
 

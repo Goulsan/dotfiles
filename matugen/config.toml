@@ -1,0 +1,25 @@
+[config]
+[config.wallpaper]
+command = "feh"
+arguments = ["--bg-fill"]
+set = true
+
+[templates.i3]
+input_path = "~/.config/matugen/templates/i3-colors.conf"
+output_path = "~/.config/i3/colors.conf"
+post_hook = "i3-msg reload"
+
+[templates.polybar]
+input_path = "~/.config/matugen/templates/polybar-colors.ini"
+output_path = "~/.config/polybar/colors.ini"
+post_hook = "polybar-msg cmd restart"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/rofi-colors.rasi"
+output_path = "~/.config/rofi/colors.rasi"
+
+[templates.dunst]
+input_path = "~/.config/matugen/templates/dunstrc-colors.conf"
+output_path = "~/.config/dunst/dunstrc.d/99-matugen.conf"
+post_hook = "dunstctl reload"
+

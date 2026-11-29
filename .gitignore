@@ -25,3 +25,5 @@
 !polybar-configs/
 !polybar-configs/**
 !polybar-position.sh
+!matugen/
+!matugen/**

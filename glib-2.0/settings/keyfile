@@ -20,7 +20,26 @@ show-hidden=false
 migrated-gtk-settings=true
 
 [org/blueman/general]
-window-properties=[700, 409, 725, 476]
+window-properties=[1410, 828, 15, 57]
 
 [org/blueman/plugins/recentconns]
 recent-connections=[{'adapter': '00:1A:7D:DA:71:13', 'address': '54:84:50:FC:D1:51', 'alias': 'Redmi Buds 6 Play', 'icon': 'audio-headset', 'name': 'Audio and input profiles', 'uuid': '00000000-0000-0000-0000-000000000000', 'time': '1795897090.7960005', 'device': '/org/bluez/hci0/dev_54_84_50_FC_D1_51'}]
+
+[org/gnome/boxes]
+view='icon-view'
+window-maximized=false
+first-run=false
+window-size=[698, 826]
+window-position=[16, 16]
+
+[org/xfce/mousepad/state/application]
+session=['1;;+file:///home/clippy/Downloads/ukl/UnpackerSystem/erofs/product_a/etc/device_info.json']
+
+[org/xfce/mousepad/state/window]
+width=700
+height=828
+maximized=false
+fullscreen=false
+
+[org/xfce/mousepad/state/search]
+search-history=['ro.miui.ui.font.theme_apply']
